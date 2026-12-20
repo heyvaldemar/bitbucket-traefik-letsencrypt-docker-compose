@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+_(no unreleased changes yet)_
+
+## [1.9.42] - 2026-12-20
+
 ### Security
 
 - **`atlassian/bitbucket:10.5.4` was rebuilt upstream**; the pin moved from `sha256:edf9ed7c5e21…` to `sha256:01d0ec1bacad…`. Same version, same tag, a rebuilt base image — the usual shape of a security fix in a base layer.
@@ -550,7 +554,8 @@ v1.2.0.
   deploy-and-test job that boots the stack and requires Bitbucket's
   `/status` endpoint to answer through Traefik.
 
-[Unreleased]: https://github.com/heyvaldemar/bitbucket-traefik-letsencrypt-docker-compose/compare/v1.9.41...HEAD
+[Unreleased]: https://github.com/heyvaldemar/bitbucket-traefik-letsencrypt-docker-compose/compare/v1.9.42...HEAD
+[1.9.42]: https://github.com/heyvaldemar/bitbucket-traefik-letsencrypt-docker-compose/compare/v1.9.41...v1.9.42
 [1.9.41]: https://github.com/heyvaldemar/bitbucket-traefik-letsencrypt-docker-compose/compare/v1.9.40...v1.9.41
 [1.9.40]: https://github.com/heyvaldemar/bitbucket-traefik-letsencrypt-docker-compose/compare/v1.9.39...v1.9.40
 [1.9.39]: https://github.com/heyvaldemar/bitbucket-traefik-letsencrypt-docker-compose/compare/v1.9.38...v1.9.39
